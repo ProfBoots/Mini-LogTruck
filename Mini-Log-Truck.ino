@@ -1,3 +1,5 @@
+//If nothing shows up under "Ports" when the esp32 is plugged in first verify that your usb cable has data lines. Some cables only cary power.
+//Next look into installing CP210x Drivers. Youtube tutorial here: https://www.youtube.com/watch?v=BtSE0TeybfI
 #include <Arduino.h>
 #include <ESP32Servo.h>  // by Kevin Harrington
 #include <Bluepad32.h>
